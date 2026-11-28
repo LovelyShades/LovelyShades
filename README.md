@@ -11,6 +11,12 @@
   </a>
 </p>
 
+<h3 align="center">Full-stack software engineer who ships production software solo · San Antonio, TX</h3>
+<p align="center">
+  Built <b>CrewSharp</b>, a SaaS + iPhone app a 120+ person team runs every shift · Co-founded <b>Rivaldle</b> (81,000+ players)<br>
+  B.S. Computer Science, UTSA, December 2026 · <b>Open to full-time roles starting January 2027</b>
+</p>
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:BFDFFF,100:A3CFC4&height=4"/>
 </p>
@@ -44,6 +50,7 @@
 
 ### ⚙️ AI / ML  
 ![TensorFlow.js](https://img.shields.io/badge/TensorFlow.js-7FA9B2?style=for-the-badge&logo=tensorflow&logoColor=2E3A3A&labelColor=BFDFFF)
+![Claude API](https://img.shields.io/badge/Claude%20API-C2CFB7?style=for-the-badge&logo=anthropic&logoColor=2E3A3A&labelColor=E8F5EC)
 ![OpenAI](https://img.shields.io/badge/OpenAI-AED3BE?style=for-the-badge&logo=openai&logoColor=2E3A3A&labelColor=DEF6D6)
 ![MediaPipe](https://img.shields.io/badge/MediaPipe-83AFA7?style=for-the-badge&logoColor=2E3A3A&labelColor=CFF5F0)
 
@@ -53,6 +60,9 @@
 ![AWS](https://img.shields.io/badge/AWS-847C90?style=for-the-badge&logo=amazonaws&logoColor=2E3A3A&labelColor=AE98A8)
 ![Linux](https://img.shields.io/badge/Linux-C2CFB7?style=for-the-badge&logo=linux&logoColor=2E3A3A&labelColor=E8F5EC)
 ![Nginx](https://img.shields.io/badge/Nginx-7FA9B2?style=for-the-badge&logo=nginx&logoColor=2E3A3A&labelColor=BFDFFF)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-A3CFC4?style=for-the-badge&logo=githubactions&logoColor=2E3A3A&labelColor=CFF5F0)
+![Stripe](https://img.shields.io/badge/Stripe-AED3BE?style=for-the-badge&logo=stripe&logoColor=2E3A3A&labelColor=DEF6D6)
+![iOS (Capacitor)](https://img.shields.io/badge/iOS%20(Capacitor)-83AFA7?style=for-the-badge&logo=apple&logoColor=2E3A3A&labelColor=CFF5F0)
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:A3CFC4,100:7FA9B2&height=4"/>
@@ -60,19 +70,21 @@
 
 ## 🌿 Featured Projects
 
-### 🍔 CrewSharp – Crew Training SaaS
+### 🍔 CrewSharp – Restaurant Training & Operations SaaS + iPhone App
 
 <table width="100%">
 <tr>
 <td width="60%">
 
-Multi-tenant training & evaluation platform for restaurant crews
+Multi-tenant platform for training, scheduling, shift tasks, catering, and onboarding, built and run solo
 
-🌿 React + TypeScript + Supabase  
-🔐 Row-level security, 300+ live attack-sim probes  
-💳 Stripe subscriptions & per-store billing  
-⚙️ 1,250+ unit tests, CI, pre-push security gate  
-🏪 Live in production with its first store  
+🏪 Used every shift by a 120+ person team; replaced 400+ paper evaluations, saves 20+ admin hours a month  
+📱 Native iPhone app (Capacitor 8), signed and shipped to TestFlight from GitHub Actions  
+🤖 "Sharp" AI assistant on the Claude API, with personal-data de-identification and consent  
+🔐 PostgreSQL Row Level Security + 316 live security probes proving stores can't see each other's data  
+⚙️ ~4,900 automated tests, CI, pre-push security gate · 2,000+ commits in 5 months  
+💳 Stripe subscriptions & billing across 34 serverless Edge Functions  
+🗓️ Scheduling that flags skill gaps (who's trained for what, every shift)  
 
 🌐 **Visit:**  
 https://crewsharp.com
@@ -123,12 +135,12 @@ https://www.youtube.com/watch?v=Re56C-EuaT4
 <tr>
 <td width="60%">
 
-Cloud-deployed web game
+Co-founded daily guessing game, a real business
 
-☁️ AWS EC2 + Route 53  
-🎮 Multiple game modes  
-🌿 Daily challenges  
-🐸 81k+ active users (past year)  
+🐸 81,000+ active players in the past year  
+💰 ~$12K/year in ad revenue  
+☁️ Production AWS EC2 + Route 53 + SSL, run end to end  
+🎮 Multiple game modes, daily challenges  
 
 🎥 **Watch Demo:**  
 https://www.youtube.com/watch?v=TgRu_6LoCtQ
@@ -251,7 +263,7 @@ https://www.youtube.com/watch?v=jvDDeLSpqqk
 <tr>
 <td width="60%" valign="middle">
 
-📍 <b>New Braunfels, TX</b><br><br>
+📍 <b>San Antonio, TX</b><br><br>
 📧 <a href="mailto:rosealanna18@gmail.com">rosealanna18@gmail.com</a><br><br>
 🌿 <a href="https://linkedin.com/in/alanna-matundan">LinkedIn</a><br><br>
 🐸 <a href="https://github.com/LovelyShades">GitHub</a>
